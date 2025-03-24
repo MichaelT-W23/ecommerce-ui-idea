@@ -1,0 +1,675 @@
+{
+    "Men": {
+        "DoubleCol": {
+            "Title": "Shop by category",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "T-shirts"
+                },
+                {
+                    "id": 2,
+                    "text": "Shirts"
+                },
+                {
+                    "id": 3,
+                    "text": "Hoodies"
+                },
+                {
+                    "id": 4,
+                    "text": "Jeans"
+                },
+                {
+                    "id": 5,
+                    "text": "Sweaters"
+                },
+                {
+                    "id": 6,
+                    "text": "Coats & Jackets"
+                }
+            ],
+            "ColTwo": [
+                {
+                    "id": 1,
+                    "text": "Shoes"
+                },
+                {
+                    "id": 2,
+                    "text": "Bags"
+                },
+                {
+                    "id": 3,
+                    "text": "Hats"
+                },
+                {
+                    "id": 4,
+                    "text": "Jewelry"
+                },
+                {
+                    "id": 5,
+                    "text": "Sunglasses"
+                },
+                {
+                    "id": 6,
+                    "text": "Sale",
+                    "color": "red"
+                }
+            ],
+            "BoldText": "See all men's"
+        },
+        "OneCol": {
+            "Title": "Featured",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Big & Tall"
+                },
+                {
+                    "id": 2,
+                    "text": "Black tie"
+                },
+                {
+                    "id": 3,
+                    "text": "Festival"
+                },
+                {
+                    "id": 4,
+                    "text": "Prom"
+                },
+                {
+                    "id": 5,
+                    "text": "Spring break"
+                },
+                {
+                    "id": 6,
+                    "text": "Wedding guests"
+                }
+            ]
+        },
+        "Images": [
+            {
+                "id": 1,
+                "text": "Gorpcore",
+                "path": "Men/gorpcore.png"
+            },
+            {
+                "id": 2,
+                "text": "Streetwear",
+                "path": "Men/streetwear.png"
+            },
+            {
+                "id": 3,
+                "text": "Minimalism",
+                "path": "Men/minimalism.png"
+            },
+            {
+                "id": 4,
+                "text": "Workwear",
+                "path": "Men/workwear.png"
+            }
+        ]
+    },
+    "Women": {
+        "DoubleCol": {
+            "Title": "Shop by category",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Tops"
+                },
+                {
+                    "id": 2,
+                    "text": "Jeans"
+                },
+                {
+                    "id": 3,
+                    "text": "Sweaters"
+                },
+                {
+                    "id": 4,
+                    "text": "Skirts"
+                },
+                {
+                    "id": 5,
+                    "text": "Dresses"
+                },
+                {
+                    "id": 6,
+                    "text": "Coats & Jackets"
+                }
+            ],
+            "ColTwo": [
+                {
+                    "id": 1,
+                    "text": "Shoes"
+                },
+                {
+                    "id": 2,
+                    "text": "Bags & Purses"
+                },
+                {
+                    "id": 3,
+                    "text": "Sunglasses"
+                },
+                {
+                    "id": 4,
+                    "text": "Hats"
+                },
+                {
+                    "id": 5,
+                    "text": "Jewelry"
+                },
+                {
+                    "id": 6,
+                    "text": "Sale"
+                }
+            ],
+            "BoldText": "See all women's"
+        },
+        "OneCol": {
+            "Title": "Featured",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Plus Size"
+                },
+                {
+                    "id": 2,
+                    "text": "Festival"
+                },
+                {
+                    "id": 3,
+                    "text": "Party fits"
+                },
+                {
+                    "id": 4,
+                    "text": "Prom"
+                },
+                {
+                    "id": 5,
+                    "text": "Spring break"
+                },
+                {
+                    "id": 6,
+                    "text": "Wedding guests"
+                }
+            ]
+        },
+        "Images": [
+            {
+                "id": 1,
+                "text": "Minimalism",
+                "path": "Women/minimalism.png"
+            },
+            {
+                "id": 2,
+                "text": "Coquette",
+                "path": "Women/coquette.png"
+            },
+            {
+                "id": 3,
+                "text": "Y2k",
+                "path": "Women/y2k.png"
+            },
+            {
+                "id": 4,
+                "text": "Boho",
+                "path": "Women/boho.png"
+            }
+        ]
+    },
+    "Kids": {
+        "OneCol": {
+            "Title": "Shop by category",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Tops"
+                },
+                {
+                    "id": 2,
+                    "text": "Pants"
+                },
+                {
+                    "id": 3,
+                    "text": "Dresses"
+                },
+                {
+                    "id": 4,
+                    "text": "Jackets"
+                },
+                {
+                    "id": 5,
+                    "text": "Shoes"
+                },
+                {
+                    "id": 6,
+                    "text": "Bundles"
+                }
+            ],
+            "BoldText": "See all kids"
+        },
+        "OneColTwo": {
+            "Title": "Popular brands",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Carhartt"
+                },
+                {
+                    "id": 2,
+                    "text": "Carter's"
+                },
+                {
+                    "id": 3,
+                    "text": "Gap"
+                },
+                {
+                    "id": 4,
+                    "text": "Nike"
+                },
+                {
+                    "id": 5,
+                    "text": "OshKosh B’gosh"
+                },
+                {
+                    "id": 6,
+                    "text": "Vans"
+                }
+            ]
+        },
+        "OneColThree": {
+            "Title": "Shop by gender",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Boy"
+                },
+                {
+                    "id": 2,
+                    "text": "Girl"
+                },
+                {
+                    "id": 3,
+                    "text": "Unisex"
+                }
+            ]
+        },
+        "ImageData": {
+            "Title": "Shop by age",
+            "Images": [
+                {
+                    "id": 1,
+                    "text": "Baby (0-12m)",
+                    "path": "Kids/baby.png"
+                },
+                {
+                    "id": 2,
+                    "text": "Toddler (1-3 years)",
+                    "path": "Kids/toddler.png"
+                },
+                {
+                    "id": 3,
+                    "text": "Child (4-12 years)",
+                    "path": "Kids/child.png"
+                },
+                {
+                    "id": 4,
+                    "text": "Teen (13-16 years)",
+                    "path": "Kids/teen.png"
+                }
+            ]
+        }
+    },
+    "Sports": {
+        "OneCol": {
+            "Title": "Shop by category",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Jerseys"
+                },
+                {
+                    "id": 2,
+                    "text": "Sneakers"
+                },
+                {
+                    "id": 3,
+                    "text": "Sweatpants"
+                },
+                {
+                    "id": 4,
+                    "text": "Sweatshirts"
+                },
+                {
+                    "id": 5,
+                    "text": "Tracksuits"
+                },
+                {
+                    "id": 6,
+                    "text": "Hats"
+                },
+                {
+                    "id": 7,
+                    "text": "Scarves"
+                },
+                {
+                    "id": 8,
+                    "text": "Cleats"
+                }
+            ],
+            "BoldText": "Sell all sportswear"
+        },
+        "OneColTwo": {
+            "Title": "Shop vintage",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Vintage jerseys"
+                },
+                {
+                    "id": 2,
+                    "text": "Vintage sneakers"
+                },
+                {
+                    "id": 3,
+                    "text": "Vintage sweatpants"
+                },
+                {
+                    "id": 4,
+                    "text": "Vintage sweatshirts"
+                },
+                {
+                    "id": 5,
+                    "text": "Vintage tracksuits"
+                },
+                {
+                    "id": 6,
+                    "text": "Vintage hats"
+                },
+                {
+                    "id": 7,
+                    "text": "Vintage scarves"
+                },
+                {
+                    "id": 8,
+                    "text": "Vintage shorts"
+                }
+            ]
+        },
+        "OneColThree": {
+            "Title": "Shop by league",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "NFL"
+                },
+                {
+                    "id": 2,
+                    "text": "NHL"
+                },
+                {
+                    "id": 3,
+                    "text": "NBA"
+                }
+            ]
+        },
+        "ImageData": {
+            "Title": "Shop by sport",
+            "Images": [
+                {
+                    "id": 1,
+                    "text": "F1",
+                    "path": "Sports/f1.png"
+                },
+                {
+                    "id": 2,
+                    "text": "Yoga",
+                    "path": "Sports/yoga.png"
+                },
+                {
+                    "id": 3,
+                    "text": "Running",
+                    "path": "Sports/running.png"
+                },
+                {
+                    "id": 4,
+                    "text": "Soccer",
+                    "path": "Sports/soccer.png"
+                }
+            ]
+        }
+    },
+    "Brands": {
+        "TripleCol": {
+            "Title": "Popular brands",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Abercrombie & Fitch"
+                },
+                {
+                    "id": 2,
+                    "text": "Adidas"
+                },
+                {
+                    "id": 3,
+                    "text": "Brandy Melville"
+                },
+                {
+                    "id": 4,
+                    "text": "Carhartt"
+                },
+                {
+                    "id": 5,
+                    "text": "Dickies"
+                },
+                {
+                    "id": 6,
+                    "text": "Dr. Martens"
+                }
+            ],
+            "ColTwo": [
+                {
+                    "id": 1,
+                    "text": "Free People"
+                },
+                {
+                    "id": 2,
+                    "text": "Harley Davidson"
+                },
+                {
+                    "id": 3,
+                    "text": "Jordan"
+                },
+                {
+                    "id": 4,
+                    "text": "Lululemon"
+                },
+                {
+                    "id": 5,
+                    "text": "New Balance"
+                },
+                {
+                    "id": 6,
+                    "text": "Nike"
+                }
+            ],
+            "ColThree": [
+                {
+                    "id": 1,
+                    "text": "Patagonia"
+                },
+                {
+                    "id": 2,
+                    "text": "Polo Ralph Lauren"
+                },
+                {
+                    "id": 3,
+                    "text": "Supreme"
+                },
+                {
+                    "id": 4,
+                    "text": "The North Face"
+                },
+                {
+                    "id": 5,
+                    "text": "Urban Outfitters"
+                },
+                {
+                    "id": 6,
+                    "text": "Zara"
+                }
+            ],
+            "BoldText": "See all brands"
+        },
+        "Images": [
+            {
+                "id": 1,
+                "text": "Levi's",
+                "path": "Brands/levis.png"
+            },
+            {
+                "id": 2,
+                "text": "Stüssy",
+                "path": "Brands/stussy.png"
+            }
+        ]
+    },
+    "Sale": {
+        "DoubleCol": {
+            "Title": "Women's sale",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Tops"
+                },
+                {
+                    "id": 2,
+                    "text": "Bottoms"
+                },
+                {
+                    "id": 3,
+                    "text": "Dresses"
+                },
+                {
+                    "id": 4,
+                    "text": "Coats & Jackets"
+                },
+                {
+                    "id": 5,
+                    "text": "Shoes"
+                },
+                {
+                    "id": 6,
+                    "text": "Accessories"
+                }
+            ],
+            "ColTwo": [
+                {
+                    "id": 1,
+                    "text": "T-shirts"
+                },
+                {
+                    "id": 2,
+                    "text": "Bags & Purses"
+                },
+                {
+                    "id": 3,
+                    "text": "Skirts"
+                },
+                {
+                    "id": 4,
+                    "text": "Leather jackets"
+                },
+                {
+                    "id": 5,
+                    "text": "Sneakers"
+                },
+                {
+                    "id": 6,
+                    "text": "Boots"
+                }
+            ],
+            "BoldText": "See all women's sale" 
+        },
+        "DoubleColTwo": {
+            "Title": "Men's sale",
+            "ColOne": [
+                {
+                    "id": 1,
+                    "text": "Tops"
+                },
+                {
+                    "id": 2,
+                    "text": "Bottoms"
+                },
+                {
+                    "id": 3,
+                    "text": "Coats & Jackets"
+                },
+                {
+                    "id": 4,
+                    "text": "Shoes"
+                },
+                {
+                    "id": 5,
+                    "text": "Accessories"
+                },
+                {
+                    "id": 6,
+                    "text": "T-shirts"
+                }
+            ],
+            "ColTwo": [
+                {
+                    "id": 1,
+                    "text": "Sweaters"
+                },
+                {
+                    "id": 2,
+                    "text": "Windbreakers"
+                },
+                {
+                    "id": 3,
+                    "text": "Casual pants"
+                },
+                {
+                    "id": 4,
+                    "text": "Jeans"
+                },
+                {
+                    "id": 5,
+                    "text": "Sneakers"
+                },
+                {
+                    "id": 6,
+                    "text": "Boots"
+                }
+            ],
+            "BoldText": "See all men's sale" 
+        },
+        "Images": [
+            {
+                "id": 1,
+                "unused-text": "Under $100",
+                "path": "Sale/Under100.png"
+            },
+            {
+                "id": 2,
+                "unused-text": "Under $50",
+                "path": "Sale/Under50.png"
+            },
+            {
+                "id": 3,
+                "unused-text": "Under $20",
+                "path": "Sale/Under20.png"
+            },
+            {
+                "id": 4,
+                "unused-text": "Under $10",
+                "path": "Sale/Under10.png"
+            }
+        ]
+    }
+}

@@ -647,22 +647,22 @@
         "Images": [
             {
                 "id": 1,
-                "text": "Under $100",
+                "unused-text": "Under $100",
                 "path": "Sale/Under100.png"
             },
             {
                 "id": 2,
-                "text": "Under $50",
+                "unused-text": "Under $50",
                 "path": "Sale/Under50.png"
             },
             {
                 "id": 3,
-                "text": "Under $20",
+                "unused-text": "Under $20",
                 "path": "Sale/Under20.png"
             },
             {
                 "id": 4,
-                "text": "Under $10",
+                "unused-text": "Under $10",
                 "path": "Sale/Under10.png"
             }
         ]
